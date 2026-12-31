@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: EF_RE_Weapon SubMenu
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 11400000, guid: a08ddd02571584541ab439942736d022, type: 2}
+  controls:
+  - name: Toggle
+    icon: {fileID: 2800000, guid: a447333288f8c604ebd7936f4818a934, type: 3}
+    type: 102
+    parameter:
+      name: EF_RE_Weapon Toggle
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Sword
+    icon: {fileID: 2800000, guid: dde2ff8d1520b9c418febe0cc576850f, type: 3}
+    type: 102
+    parameter:
+      name: EF_RE_Weapon Sword
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Gun
+    icon: {fileID: 2800000, guid: bee84d7fdcdbef34f96f3bb374a86906, type: 3}
+    type: 102
+    parameter:
+      name: EF_RE_Weapon Gun
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Scythe
+    icon: {fileID: 2800000, guid: c44795fc29907f64ea12e49597fde440, type: 3}
+    type: 102
+    parameter:
+      name: EF_RE_Weapon Scythe
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []

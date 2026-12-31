@@ -1,0 +1,178 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5222777006285794393
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3381240198316188773}
+  - component: {fileID: 2937297297243262449}
+  m_Layer: 0
+  m_Name: SPS Plug
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3381240198316188773
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5222777006285794393}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.6992331, y: -0.00021033098, z: -0.00020571842, w: 0.7148937}
+  m_LocalPosition: {x: 0.0005, y: 0.0066, z: 0.0019}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2367419156365696913}
+  m_LocalEulerAnglesHint: {x: -122.624, y: -0.08999634, z: 0.01600647}
+--- !u!114 &2937297297243262449
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5222777006285794393}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d4cd252f8c146639507ecd55bc2b48a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 10
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1371.0
+  autoRenderer: 1
+  autoPosition: 1
+  autoLength: 1
+  useBoneMask: 1
+  textureMask:
+    version: 1
+    fileID: 0
+    guid: 
+    id: 
+    objRef: {fileID: 0}
+  length: 0
+  autoRadius: 1
+  radius: 0
+  name: 
+  unitsInMeters: 0
+  configureTps: 0
+  enableSps: 1
+  spsAutorig: 1
+  spsBlendshapes: []
+  configureTpsMesh: []
+  spsAnimatedEnabled: 1
+  useLegacyRendererFinder: 0
+  addDpsTipLight: 0
+  postBakeActions:
+    actions: []
+  spsOverrun: 1
+  enableDepthAnimations: 0
+  depthActions: []
+  depthActions2: []
+  useHipAvoidance: 1
+  useSharedTag: 1
+  useLights: 1
+  includeTags: []
+  excludeTags: []
+  configureSps: 0
+  spsBoneMask: 1
+  spsTextureMask:
+    version: 1
+    fileID: 0
+    guid: 
+    id: 
+    objRef: {fileID: 0}
+  configureTpsMask:
+    version: 1
+    fileID: 0
+    guid: 
+    id: 
+    objRef: {fileID: 0}
+  references:
+    version: 2
+    RefIds: []
+--- !u!1001 &3864759549609405829
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4818537862083288838, guid: 173358732e0997f46a2486e09e7793db,
+        type: 3}
+      propertyPath: m_Name
+      value: Kuroki_FutaDick_SPS Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 5302199161214387644, guid: 173358732e0997f46a2486e09e7793db,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5302199161214387644, guid: 173358732e0997f46a2486e09e7793db,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5302199161214387644, guid: 173358732e0997f46a2486e09e7793db,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5302199161214387644, guid: 173358732e0997f46a2486e09e7793db,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5302199161214387644, guid: 173358732e0997f46a2486e09e7793db,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5302199161214387644, guid: 173358732e0997f46a2486e09e7793db,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5302199161214387644, guid: 173358732e0997f46a2486e09e7793db,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5302199161214387644, guid: 173358732e0997f46a2486e09e7793db,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5302199161214387644, guid: 173358732e0997f46a2486e09e7793db,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5302199161214387644, guid: 173358732e0997f46a2486e09e7793db,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 1547164010806620692, guid: 173358732e0997f46a2486e09e7793db,
+        type: 3}
+      insertIndex: 0
+      addedObject: {fileID: 3381240198316188773}
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 173358732e0997f46a2486e09e7793db, type: 3}
+--- !u!4 &2367419156365696913 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1547164010806620692, guid: 173358732e0997f46a2486e09e7793db,
+    type: 3}
+  m_PrefabInstance: {fileID: 3864759549609405829}
+  m_PrefabAsset: {fileID: 0}

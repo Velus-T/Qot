@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -340790334, guid: 67cc4cb7839cd3741b63733d5adf0442, type: 3}
+  m_Name: EF_RE_BreastToy SubMenu
+  m_EditorClassIdentifier: 
+  Parameters: {fileID: 11400000, guid: 80a40ddb3934bf04197bc36741c21eaa, type: 2}
+  controls:
+  - name: Particle
+    icon: {fileID: 2800000, guid: a6094f1d0a2a5c045a9202ac905743cc, type: 3}
+    type: 102
+    parameter:
+      name: EF_RE_BreastToy_Particle
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Up
+    icon: {fileID: 2800000, guid: 9bd216ad3a337c94c8a7ce4df7a5fd59, type: 3}
+    type: 102
+    parameter:
+      name: EF_RE_BreastToy_Up
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
+  - name: Auto
+    icon: {fileID: 2800000, guid: 92a468d56ac131c47900d10f70d3f0b9, type: 3}
+    type: 102
+    parameter:
+      name: EF_RE_BreastToy_Auto
+    value: 1
+    style: 0
+    subMenu: {fileID: 0}
+    subParameters: []
+    labels: []
